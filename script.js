@@ -1,33 +1,32 @@
-const currentPage = window.location.pathname.split("/").pop() || "index.html";
-  document.querySelectorAll(".navigation a").forEach((link) => {
-    const href = link.getAttribute("href");
-    if (href === currentPage) {
-      link.setAttribute("aria-current", "page");
-      link.style.fontWeight = "bold";
-      link.style.textDecoration = "underline";
-    }
-  });
- document.querySelectorAll('a[href^="#"]').forEach((link) => {
-    link.addEventListener("click", (event) => {
-      const target = document.querySelector(link.getAttribute("href"));
-      if (target) {
-        event.preventDefault();
-        target.scrollIntoView({ behavior: "smooth", block: "start" });
-        target.setAttribute("tabindex", "-1");
-        target.focus({ preventScroll: true });
-      }
-    });
-  });
- const footer = document.querySelector("footer");
-  if (footer) {
-    footer.textContent = `Created by Taytum Carpenter © ${new Date().getFullYear()}`;
-  }
-const toggle = document.createElement("button");
-  toggle.type = "button";
-  toggle.textContent = "Toggle dark mode";
-  toggle.style.margin = "12px 0";
-  document.querySelector("header").appendChild(toggle);
+const form = document.getElementById("contactForm");
+const result = document.getElementById("result");
 
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const phonePattern = /^[0-9+()\-\s]{7,}$/;
+
+function clearError(input) {
+  document.getElementById(input.id + "-error").textContent = "";
+  input.removeAttribute("aria-invalid");
+}
+
+function validateField(input) {
+  const value = input.value.trim();
+
+  if (input.required && value === "") {
+    showError(input, "This field is required.");
+    return false;
+  }
+  if (input.type === "email" && !emailPattern.test(value)) {
+    showError(input, "Please enter a valid email, like name@example.com.");
+    return false;
+  }
+  if (input.type === "tel" && !phonePattern.test(value)) {
+    showError(input, "Please enter a valid phone number (digits, +, -, parentheses).");
+    return false;
+  }
+  clearError(input);
+  return true;
+}
   const applyTheme = (dark) => {
     document.body.style.backgroundColor = dark ? "#1b1b1b" : "";
     document.body.style.color = dark ? "#f5f5dc" : "";
