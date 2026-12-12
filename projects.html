@@ -1,115 +1,294 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects &amp; Skills | Taytum Carpenter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="nav-inner">
+            <a class="brand" href="index.html"><span aria-hidden="true">🤖</span> Taytum Carpenter</a>
+            <div class="header-actions">
+                <button type="button" class="theme-toggle" aria-pressed="false">
+                    <span class="theme-icon" aria-hidden="true">🌙</span>
+                    <span class="theme-text">Dark mode</span>
+                </button>
+                <button type="button" class="nav-toggle" aria-expanded="false"
+                        aria-controls="primary-nav" aria-label="Open menu">
+                    <span class="nav-toggle-bar" aria-hidden="true"></span>
+                </button>
+            </div>
+            <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="projects.html" aria-current="page">Projects</a>
+                <a href="about.html">About &amp; Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+        <section class="page-hero">
+            <p class="eyebrow reveal">Exploring technology, creativity, and problem-solving</p>
+            <h1 class="reveal">My Projects &amp; <span class="highlight">Skills</span></h1>
+        </section>
+
+        <div class="content-container">
+
+            <section class="section-block reveal" aria-labelledby="interests-heading">
+                <h2 id="interests-heading">My Interests in Technology</h2>
+                <p>I am currently pursuing an Associate of Science in Information Technology. I am especially interested in artificial intelligence, robotics, and how technology can be used to solve real-world problems.</p>
+            </section>
+
+            <section class="section-block reveal" aria-labelledby="projects-heading">
+                <h2 id="projects-heading">My Projects</h2>
+                <p class="section-tip">Flip each card to learn more.</p>
+
+                <div class="project-grid">
+                    <article class="flip-card">
+                        <div class="flip-inner">
+                            <div class="flip-face flip-front">
+                                <span class="flip-icon" aria-hidden="true">💻</span>
+                                <h3>Website Development</h3>
+                                <button type="button" class="btn btn-small flip-btn">Tell me more<span class="sr-only"> about Website Development</span></button>
+                            </div>
+                            <div class="flip-face flip-back">
+                                <p>I am learning how to build websites using HTML, JavaScript, and CSS. This website is an example of my developing skills in web design, accessibility, and organization.</p>
+                                <button type="button" class="btn btn-small btn-outline flip-btn">Flip back</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="flip-card">
+                        <div class="flip-inner">
+                            <div class="flip-face flip-front">
+                                <span class="flip-icon" aria-hidden="true">🧠</span>
+                                <h3>Artificial Intelligence</h3>
+                                <button type="button" class="btn btn-small flip-btn">Tell me more<span class="sr-only"> about Artificial Intelligence</span></button>
+                            </div>
+                            <div class="flip-face flip-back">
+                                <p>I am interested in learning how artificial intelligence works and how it can be used to improve technology, automate tasks, and solve everyday problems.</p>
+                                <button type="button" class="btn btn-small btn-outline flip-btn">Flip back</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="flip-card">
+                        <div class="flip-inner">
+                            <div class="flip-face flip-front">
+                                <span class="flip-icon" aria-hidden="true">🤖</span>
+                                <h3>Robotics</h3>
+                                <button type="button" class="btn btn-small flip-btn">Tell me more<span class="sr-only"> about Robotics</span></button>
+                            </div>
+                            <div class="flip-face flip-back">
+                                <p>Robotics interests me because it combines technology, programming, engineering, and problem-solving to create useful machines and automated systems.</p>
+                                <button type="button" class="btn btn-small btn-outline flip-btn">Flip back</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="flip-card">
+                        <div class="flip-inner">
+                            <div class="flip-face flip-front">
+                                <span class="flip-icon" aria-hidden="true">🧩</span>
+                                <h3>Problem-Solving</h3>
+                                <button type="button" class="btn btn-small flip-btn">Tell me more<span class="sr-only"> about Problem-Solving</span></button>
+                            </div>
+                            <div class="flip-face flip-back">
+                                <p>I enjoy learning how technology works, troubleshooting problems, and finding ways to make systems and processes more efficient.</p>
+                                <button type="button" class="btn btn-small btn-outline flip-btn">Flip back</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section-block reveal" aria-labelledby="skills-heading">
+                <h2 id="skills-heading">My Skills</h2>
+                <ul class="chips">
+                    <li class="chip"><span aria-hidden="true">🔧</span> Problem-solving and troubleshooting</li>
+                    <li class="chip"><span aria-hidden="true">🤝</span> Communication and teamwork</li>
+                    <li class="chip"><span aria-hidden="true">😊</span> Customer service</li>
+                    <li class="chip"><span aria-hidden="true">🗂️</span> Adaptability and organization</li>
+                    <li class="chip"><span aria-hidden="true">💻</span> Learning HTML, JavaScript, and CSS</li>
+                    <li class="chip"><span aria-hidden="true">🤖</span> Interest in AI and robotics</li>
+                </ul>
+            </section>
+
+            <section class="section-block reveal" aria-labelledby="goals-heading">
+                <h2 id="goals-heading">My Future Goals</h2>
+                <p>My goal is to continue developing my technical skills and gain hands-on experience in the IT field. I hope to explore opportunities involving artificial intelligence, robotics, and other emerging technologies.</p>
+            </section>
+
+            <!-- Robot Quiz -->
+            <section class="section-block quiz-block reveal" id="quiz" aria-labelledby="quiz-heading">
+                <h2 id="quiz-heading">Robot Quiz <span aria-hidden="true">🤖</span></h2>
+                <p class="quiz-progress" id="quiz-progress">Test your tech smarts!</p>
+                <p class="quiz-question" id="quiz-question">Turn on JavaScript to play the quiz.</p>
+                <div class="quiz-answers" id="quiz-answers" role="group" aria-labelledby="quiz-question"></div>
+                <p class="quiz-feedback" id="quiz-feedback" role="status" aria-live="polite"></p>
+                <button type="button" class="btn" id="quiz-next" hidden>Next Question</button>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Taytum Carpenter | Information Technology Student</p>
+        <p class="footer-note"><span aria-hidden="true">🤖</span> Built with HTML, CSS and JavaScript</p>
+    </footer>
+
+    <button type="button" class="to-top" id="to-top" aria-label="Back to top" hidden>↑</button>
+
+</body>
+</html>
+
+3. about.html
+
+html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects & Skills | My Website</title>
+    <title>About &amp; Contact | Taytum Carpenter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
 
-    <header>
-        <h1>My Projects & Skills</h1>
-        <p>Exploring technology, creativity, and problem-solving.</p>
+    <a class="skip-link" href="#main">Skip to main content</a>
 
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html" aria-current="page">Projects</a></li>
-                <li><a href="about.html">About / Contact</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="nav-inner">
+            <a class="brand" href="index.html"><span aria-hidden="true">🤖</span> Taytum Carpenter</a>
+            <div class="header-actions">
+                <button type="button" class="theme-toggle" aria-pressed="false">
+                    <span class="theme-icon" aria-hidden="true">🌙</span>
+                    <span class="theme-text">Dark mode</span>
+                </button>
+                <button type="button" class="nav-toggle" aria-expanded="false"
+                        aria-controls="primary-nav" aria-label="Open menu">
+                    <span class="nav-toggle-bar" aria-hidden="true"></span>
+                </button>
+            </div>
+            <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html" aria-current="page">About &amp; Contact</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main id="main" tabindex="-1">
 
-        <section>
-            <h2>My Interests in Technology</h2>
-            <p>
-                I am currently pursuing an Associate of Science in
-                Information Technology. I am especially interested in
-                artificial intelligence, robotics, and how technology
-                can be used to solve real-world problems.
-            </p>
+        <section class="page-hero">
+            <p class="eyebrow reveal">Get to know more about my background, interests, and goals</p>
+            <h1 class="reveal">About <span class="highlight">Me</span></h1>
         </section>
 
-        <section>
-            <h2>My Projects</h2>
+        <div class="content-container">
 
-            <div class="project-container">
+            <section class="section-block reveal" aria-labelledby="little-heading">
+                <h2 id="little-heading">A Little About Me</h2>
+                <p>Hello! I am an Information Technology student currently pursuing an Associate of Science degree. I enjoy learning about technology, discovering how things work, and finding creative ways to solve problems.</p>
+                <p>I consider myself adaptable, dependable, and motivated to keep learning. I enjoy working with others while also challenging myself to develop new skills.</p>
+            </section>
 
-                <article class="project-card">
-                    <h3>Website Development</h3>
-                    <p>
-                        I am learning how to build websites using HTML, JavaScript,
-                        and CSS. This website is an example of my
-                        developing skills in web design, accessibility,
-                        and organization.
-                    </p>
-                </article>
+            <div class="info-grid">
+                <section class="section-block reveal" aria-labelledby="education-heading">
+                    <h2 id="education-heading"><span aria-hidden="true">🎓</span> My Education</h2>
+                    <p>I am pursuing an Associate of Science in Information Technology. Through my education, I am developing knowledge of computers, technology, web development, and problem-solving.</p>
+                </section>
 
-                <article class="project-card">
-                    <h3>Artificial Intelligence</h3>
-                    <p>
-                        I am interested in learning how artificial
-                        intelligence works and how it can be used to
-                        improve technology, automate tasks, and solve
-                        everyday problems.
-                    </p>
-                </article>
-
-                <article class="project-card">
-                    <h3>Robotics</h3>
-                    <p>
-                        Robotics interests me because it combines
-                        technology, programming, engineering, and
-                        problem-solving to create useful machines
-                        and automated systems.
-                    </p>
-                </article>
-
-                <article class="project-card">
-                    <h3>Problem-Solving</h3>
-                    <p>
-                        I enjoy learning how technology works,
-                        troubleshooting problems, and finding ways
-                        to make systems and processes more efficient.
-                    </p>
-                </article>
-
+                <section class="section-block reveal" aria-labelledby="future-heading">
+                    <h2 id="future-heading"><span aria-hidden="true">🚀</span> My Future Goals</h2>
+                    <p>My goal is to build a career in the technology field where I can continue learning and developing my skills. I am especially interested in exploring opportunities involving artificial intelligence and robotics.</p>
+                    <p>I hope to gain hands-on experience through internships, projects, and other opportunities that will help me grow as an IT professional.</p>
+                </section>
             </div>
-        </section>
 
-        <section>
-            <h2>My Skills</h2>
-            <ul>
-                <li>Problem-solving and troubleshooting</li>
-                <li>Communication and teamwork</li>
-                <li>Customer service</li>
-                <li>Adaptability and organization</li>
-                <li>Learning HTML, JavaScript, and CSS</li>
-                <li>Interest in AI and robotics</li>
-            </ul>
-        </section>
+            <section class="section-block reveal" aria-labelledby="interests-heading">
+                <h2 id="interests-heading">My Interests</h2>
+                <ul class="chips">
+                    <li class="chip"><span aria-hidden="true">🖥️</span> Information Technology</li>
+                    <li class="chip"><span aria-hidden="true">🧠</span> Artificial Intelligence</li>
+                    <li class="chip"><span aria-hidden="true">🤖</span> Robotics and automation</li>
+                    <li class="chip"><span aria-hidden="true">🎨</span> Web development and design</li>
+                    <li class="chip"><span aria-hidden="true">✨</span> Learning about new technology</li>
+                </ul>
+            </section>
 
-        <section>
-            <h2>My Future Goals</h2>
-            <p>
-                My goal is to continue developing my technical skills
-                and gain hands-on experience in the IT field. I hope
-                to explore opportunities involving artificial
-                intelligence, robotics, and other emerging technologies.
-            </p>
-        </section>
+            <section class="section-block reveal" id="contact" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">Contact Me</h2>
+                <p>Have a question or want to connect? Fill out the form below. Fields marked with <span aria-hidden="true">*</span><span class="sr-only">an asterisk</span> are required.</p>
 
+                <form id="contact-form" action="#" method="post" novalidate>
+
+                    <div class="form-group">
+                        <label for="name">Full Name <span aria-hidden="true">*</span></label>
+                        <input type="text" id="name" name="name" autocomplete="name"
+                               required aria-describedby="name-error">
+                        <p id="name-error" class="error-message" hidden></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                        <input type="email" id="email" name="email" autocomplete="email"
+                               required aria-describedby="email-error">
+                        <p id="email-error" class="error-message" hidden></p>
+                    </div>
+
+                    <fieldset class="topic-group">
+                        <legend>What would you like to discuss?</legend>
+                        <div class="topic-options">
+                            <label class="topic-option">
+                                <input type="radio" name="topic" value="general">
+                                <span><span aria-hidden="true">💬</span> General Question</span>
+                            </label>
+                            <label class="topic-option">
+                                <input type="radio" name="topic" value="school">
+                                <span><span aria-hidden="true">🎓</span> School or Projects</span>
+                            </label>
+                            <label class="topic-option">
+                                <input type="radio" name="topic" value="career">
+                                <span><span aria-hidden="true">🚀</span> Career Opportunities</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="message">Your Message <span aria-hidden="true">*</span></label>
+                        <textarea id="message" name="message" rows="5" maxlength="500"
+                                  required aria-describedby="message-count message-error"></textarea>
+                        <p id="message-count" class="char-count">0 / 500 characters</p>
+                        <p id="message-error" class="error-message" hidden></p>
+                    </div>
+
+                    <button type="submit" class="btn">Send Message <span aria-hidden="true">🚀</span></button>
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </div>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 Taytum Carpenter | Information Technology Student</p>
+        <p class="footer-note"><span aria-hidden="true">🤖</span> Built with HTML, CSS and JavaScript</p>
     </footer>
 
-    <script src="script.js"></script>
+    <button type="button" class="to-top" id="to-top" aria-label="Back to top" hidden>↑</button>
 
 </body>
-</html>   
+</html> 
